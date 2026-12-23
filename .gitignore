@@ -1,0 +1,16 @@
+__pycache__/
+*.py[cod]
+.venv/
+.terraform/
+*.tfstate*
+*.tfvars*
+*.tfplan
+tfplan
+.env*
+local.settings.json
+.python_packages/
+*.zip
+*.db
+*.sqlite
+*.log
+.rehearsal/
