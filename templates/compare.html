@@ -1,0 +1,47 @@
+{% extends "base.html" %}
+{% block body %}
+<section class="map">
+  <div><div class="kicker">Walking directions &nbsp; / &nbsp; Draft review</div>
+  <h1>What got lost<br>in the edit?</h1>
+  <p>Check which landmarks survived a rewrite and see how the instructions changed.</p></div>
+  <img src="/static/bend.svg" alt="Illustrated river walk from the old bridge through an orchard to a mill">
+</section>
+<form id="upload" class="sheet">
+  <div class="input-row">
+    <div>
+      <h2>Choose your drafts</h2>
+      <p>Up to 10 UTF-8 .txt files, 1 MiB each.</p>
+      <input type="file" id="files" multiple accept=".txt,text/plain" class="visually">
+      <label for="files" class="button ghost" id="pick">＋ &nbsp; Add files</label>
+      <button type="button" id="samples" class="link">Try three examples</button>
+      <div id="picked"></div>
+    </div>
+    <fieldset><legend>What should we check?</legend>
+      <label><input type="checkbox" name="metric" value="words" checked>Word use &amp; landmarks</label>
+      <label><input type="checkbox" name="metric" value="starts" checked>Sentence starts</label>
+      <label><input type="checkbox" name="metric" value="lengths" checked>Sentence lengths</label>
+    </fieldset>
+  </div>
+  <div class="bar"><span>Use public examples only. Filenames and counts are retained.<br>Common words may appear in the shared field record.</span>
+    <button id="go" type="submit">Compare drafts &nbsp; →</button>
+  </div>
+</form>
+<p id="notice" role="status"></p>
+<section id="results" tabindex="-1" hidden>
+  <div class="heading"><div><div class="kicker" id="time"></div><h2>Draft comparison</h2></div>
+    <label>Compare with <select id="baseline"></select></label>
+  </div>
+  <div class="sheet" id="edits"></div>
+  <div class="bar" id="next">
+    <span id="msg" role="status"></span><button type="button" id="publish">Update field record</button>
+    <a href="/record">View field record →</a>
+  </div>
+  <div id="profiles"></div>
+</section>
+<details class="help">
+  <summary>How are landmarks and lengths counted?</summary>
+  <p>The watchlist checks exact words for a small set of places. It cannot verify a route, distinguish two bridges or recognise synonyms. The list covers {{ places|join(', ') }}.</p>
+  <p>Lengths include common words. Starts keep them too. Word rankings omit 127 common words. The standard deviation describes this whole draft. Compare any version using the selector.</p>
+  <p>Analysed means a new index entry. Cached means an earlier entry matched. Shared means another file in the same batch has identical bytes. Time per file covers the index lookup and any new work. A new draft unlocks a manual refresh. Otherwise the field record updates on the next scheduled run.</p>
+</details>
+{% endblock %}

@@ -1,0 +1,35 @@
+{% extends "base.html" %}
+{% block title %}Waymark · Field record{% endblock %}
+{% block body %}
+<section class="intro">
+  <div class="kicker">Published drafts &nbsp; / &nbsp; Reporting database</div>
+  <h1>Field record</h1>
+  <p>Each distinct text counts once. All visitors share this record.</p>
+</section>
+{% if history %}<div class="stamp">Last update &nbsp; {{ history[0].utc[:19]|replace('T',' ') }} UTC &nbsp; · &nbsp; {{ history[0].origin }}</div>{% endif %}
+<div class="sheet stats">
+  {% for key,title in [('drafts','Unique texts'),('sentences','Sentences'),('tokens','Words'),('mean','Mean length'),('median','Median length'),('long_pct','Over 15 words')] %}
+  <div><strong>{{ summary[key] if summary[key]!=none else '–' }}{% if key=='long_pct' and summary[key]!=none %}%{% endif %}</strong>{{ title }}</div>
+  {% endfor %}
+</div>
+<section class="sheet block"><div class="heading"><h2>Refresh history</h2><a href="/record">Reload ↻</a></div>
+{% if history %}
+<div class="scroll"><table>
+ <thead><tr><th>Time (UTC)</th><th>Source</th><th>Read</th><th>Added</th><th>Total</th><th>Load time</th></tr></thead>
+ <tbody>{% for r in history %}<tr><td>{{ r.utc[:19]|replace('T',' ') }}</td><td><b>{{ r.origin }}</b></td><td>{{ r.scanned }}</td><td>+{{ r.added }}</td><td>{{ r.total }}</td><td>{{ r.elapsed_ms }} ms</td></tr>{% endfor %}</tbody>
+</table></div>
+{% else %}<p>Waiting for the first publication. <a href="/">Compare a new draft</a> to refresh now.</p>{% endif %}
+</section>
+{% if terms or openings %}
+<div class="two">
+<section class="sheet block"><h2>Words on the trail</h2><p>Coverage counts texts containing the word.</p>
+<table><thead><tr><th>Word</th><th>Uses</th><th>Coverage</th></tr></thead>
+{% for t in terms %}<tr><td>{{ t.word }}</td><td>{{ t.uses }}</td><td>{{ t.coverage }} / {{ summary.drafts }}</td></tr>{% endfor %}
+</table></section>
+<section class="sheet block"><h2>Opening words</h2><p>Common words included at the start.</p>
+<table><thead><tr><th>Word</th><th>Sentences</th></tr></thead>
+{% for t in openings %}<tr><td>{{ t.word }}</td><td>{{ t.times }}</td></tr>{% endfor %}
+</table></section>
+</div>{% endif %}
+<p>Length is measured in words per sentence. Load time ends just before the database file is written. <a href="/report.json">View JSON</a></p>
+{% endblock %}

@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 312">
+<defs>
+ <pattern id="grid" width="59" height="59" patternUnits="userSpaceOnUse"><path d="M59 0H0V59" fill="none" stroke="#094058" stroke-opacity=".11"/></pattern>
+ <clipPath id="paper"><rect x="9" y="10" width="582" height="292" rx="30"/></clipPath>
+ <g id="tree"><path d="M0 -5V9" stroke="#114e47" stroke-width="3"/><circle cy="-4" r="8" fill="#6fa984" stroke="#1a6b57" stroke-width="1.6"/><circle cy="-6" cx="-2" r="2" fill="#eaf4c0"/></g>
+ <g id="spot"><circle r="10" fill="#fff7dc" stroke="#b64017" stroke-width="4"/><circle r="3.5" fill="#b64017"/></g>
+</defs>
+<g clip-path="url(#paper)">
+ <path fill="#f0efda" d="M0 0H600V312H0Z"/>
+ <g fill="none" stroke="#c6cda2" stroke-width="1.25" opacity=".72"><path transform="translate(0 0)" d="M-40 40 Q90 92 172 36 T360 32 T680 -30 M90 380 Q150 186 276 224 T511 256 T751 130"/><path transform="translate(-7 8)" d="M-40 40 Q90 92 172 36 T360 32 T680 -30 M90 380 Q150 186 276 224 T511 256 T751 130"/><path transform="translate(-14 16)" d="M-40 40 Q90 92 172 36 T360 32 T680 -30 M90 380 Q150 186 276 224 T511 256 T751 130"/><path transform="translate(-21 24)" d="M-40 40 Q90 92 172 36 T360 32 T680 -30 M90 380 Q150 186 276 224 T511 256 T751 130"/><path transform="translate(-28 32)" d="M-40 40 Q90 92 172 36 T360 32 T680 -30 M90 380 Q150 186 276 224 T511 256 T751 130"/><path transform="translate(-35 40)" d="M-40 40 Q90 92 172 36 T360 32 T680 -30 M90 380 Q150 186 276 224 T511 256 T751 130"/><path transform="translate(-42 48)" d="M-40 40 Q90 92 172 36 T360 32 T680 -30 M90 380 Q150 186 276 224 T511 256 T751 130"/><path transform="translate(-49 56)" d="M-40 40 Q90 92 172 36 T360 32 T680 -30 M90 380 Q150 186 276 224 T511 256 T751 130"/><path transform="translate(-56 64)" d="M-40 40 Q90 92 172 36 T360 32 T680 -30 M90 380 Q150 186 276 224 T511 256 T751 130"/><path transform="translate(-63 72)" d="M-40 40 Q90 92 172 36 T360 32 T680 -30 M90 380 Q150 186 276 224 T511 256 T751 130"/><path transform="translate(-70 80)" d="M-40 40 Q90 92 172 36 T360 32 T680 -30 M90 380 Q150 186 276 224 T511 256 T751 130"/><path transform="translate(-77 88)" d="M-40 40 Q90 92 172 36 T360 32 T680 -30 M90 380 Q150 186 276 224 T511 256 T751 130"/></g>
+ <path fill="#dce7be" d="m213 107 96-37 42 108-91 38Z"/>
+ <path fill="#bcdcd0" d="M580 112q-60-10-78 54t105 42M0 165q104-40 80 99L0 295Z"/>
+ <path fill="url(#grid)" d="M0 0H600V312H0Z"/>
+ <path d="M-12 50 Q145 29 185 169 C226 310 374 287 422 144 T645 66" fill="none" stroke="#88c8d6" stroke-width="43"/>
+ <path d="M-12 46 Q145 25 185 165 C226 306 374 283 422 140 T645 62" fill="none" stroke="#caecf1" stroke-width="4" stroke-dasharray="57 14 12 30"/>
+ <g fill="none" stroke="#fefef5" stroke-width="10"><path d="M65 320 139 205 224 148 214 0M159 192 332 215 391 122 585 89 620 97"/></g>
+ <g fill="#f9f2d0" stroke="#194958" stroke-width="3">
+  <g transform="translate(182 169) rotate(-23)"><rect x="-34" y="-12" width="68" height="24" rx="2"/><path d="M-33 -7H33M-33 7H33M-21 -12V12M21 -12V12"/></g>
+  <path d="M454 79V43L473 26 494 43V79Z"/><path d="M448 46 472 22 500 46Z" fill="#c8532c"/>
+  <path d="M470 79V62H478V79M460 49V56M486 49V56"/>
+  <circle cx="448" cy="72" r="15" fill="#f8b572"/><path d="M448 57V87M433 72H463M437 61 459 83M437 83 459 61"/>
+ </g>
+ <use x="246" y="123" href="#tree"/><use x="268" y="113" href="#tree"/><use x="290" y="103" href="#tree"/><use x="256" y="146" href="#tree"/><use x="278" y="136" href="#tree"/><use x="300" y="126" href="#tree"/><use x="266" y="169" href="#tree"/><use x="288" y="159" href="#tree"/><use x="310" y="149" href="#tree"/><use x="276" y="192" href="#tree"/><use x="298" y="182" href="#tree"/><use x="320" y="172" href="#tree"/><use x="55" y="180" href="#tree"/><use x="45" y="202" href="#tree"/><use x="69" y="202" href="#tree"/><use x="530" y="154" href="#tree"/><use x="548" y="142" href="#tree"/><use x="540" y="175" href="#tree"/>
+ <path d="M56 274L134 190 227 151 249 208 339 185 389 123 465 103 545 96" stroke="#be4518" stroke-width="5" stroke-linecap="round" stroke-dasharray="6 9" fill="none"/>
+ <use href="#spot" x="134" y="190"/><use href="#spot" x="339" y="185"/><use href="#spot" x="465" y="103"/>
+ <g font-family="Trebuchet MS, Arial" font-weight="bold" fill="#173f4a" stroke="#fcfaed" stroke-width="6" paint-order="stroke" font-size="19">
+  <text x="55" y="138">Old bridge</text><text x="269" y="233">Orchard</text><text x="481" y="134">Mill</text>
+ </g>
+ <path d="M54 59 63 31 72 59 63 52Z" fill="#14465a"/><text x="58" y="79" font-size="15" font-family="Arial" fill="#14465a">N</text>
+ <path d="M461 262H547" stroke="#14465a" stroke-width="3" stroke-dasharray="18 5"/><text x="459" y="282" font-size="12" letter-spacing="2" font-family="Arial" fill="#14465a">WALK 01</text>
+</g></svg>
