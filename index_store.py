@@ -65,8 +65,8 @@ class Azure:
         from azure.storage.blob import ContainerClient
         cred = ManagedIdentityCredential(client_id=client)
         url = "https://" + account
-        self.docs = TableClient(url + ".table.core.windows.net", "RouteIndex", cred)
-        self.bucket = ContainerClient(url + ".blob.core.windows.net", "ledger", cred)
+        self.docs = TableClient(url + ".table.core.windows.net", "RouteIndex", credential=cred)
+        self.bucket = ContainerClient(url + ".blob.core.windows.net", "ledger", credential=cred)
         self.db = self.bucket.get_blob_client("v1.sqlite.z")
 
     @contextmanager
